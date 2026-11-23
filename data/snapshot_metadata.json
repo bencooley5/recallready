@@ -1,21 +1,21 @@
 {
-  "code_commit": "4608713d86f855225878504666e0ef32594bd51c",
-  "date_coverage_end": "2026-11-04",
+  "code_commit": "b84f8805693046d9f1c96cb41563f3864a3b11e2",
+  "date_coverage_end": "2026-11-11",
   "date_coverage_start": "2012-06-20",
-  "ingestion_completed_at": "2026-11-16T13:45:56.487804+00:00",
-  "ingestion_started_at": "2026-11-16T13:45:55.881678+00:00",
-  "normalized_record_count": 29598,
-  "raw_record_count": 29598,
+  "ingestion_completed_at": "2026-11-23T16:07:48.775094+00:00",
+  "ingestion_started_at": "2026-11-23T16:07:48.233916+00:00",
+  "normalized_record_count": 29609,
+  "raw_record_count": 29609,
   "records_lacking_event_id": 0,
   "schema_version": "1.0.0",
-  "sha256": "2bdb0a9c3285e5aae7dc9f5127d11168c51160d9411722db92523b87b8b54353",
+  "sha256": "9ff7676a0d5d24ea40b0e16d05cecf3f50c3298145fa91ac7a9ffc8a68235f18",
   "source_endpoint": "https://api.fda.gov/food/enforcement.json",
-  "source_last_updated": "2026-11-04",
+  "source_last_updated": "2026-11-11",
   "source_name": "openFDA food enforcement",
-  "source_total_matches": 29598,
+  "source_total_matches": 29609,
   "taxonomy_versions": [
     "1.0.0"
   ],
-  "unique_events_with_non_null_event_id": 7947,
-  "unique_recall_numbers": 29597
+  "unique_events_with_non_null_event_id": 7957,
+  "unique_recall_numbers": 29608
 }
