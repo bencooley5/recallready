@@ -1,15 +1,15 @@
 {
   "classification_counts": {
-    "Class I": 13025,
-    "Class II": 14812,
+    "Class I": 13036,
+    "Class II": 14819,
     "Class III": 1796,
     "Not Yet Classified": 1
   },
   "errors": [],
   "passed": true,
   "pre_2012_missing_event_ids": 0,
-  "product_record_count": 29634,
+  "product_record_count": 29652,
   "records_lacking_event_id": 0,
-  "unique_event_count": 7972,
+  "unique_event_count": 7984,
   "warnings": []
 }
